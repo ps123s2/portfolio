@@ -4,3 +4,8 @@ assets/
 # OS-specific files
 .DS_Store
 Thumbs.db
+
+# Executables and scripts
+gh
+login.exp
+github_code.txt
